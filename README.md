@@ -1,6 +1,8 @@
+
+
 #  HTMR: Hybrid Token Masking Reinforcement Learning with Verifiable Rewards for Event Argument Extraction with Multi-Perspective Reasoning
 
-![Overview of HTMR](pic/overiew-htmr-v2.png)
+![Overview of HTMR](pic/overview-htmr-v2.png)
 
 ## 🧹 Data Preprocessing
 
@@ -101,7 +103,7 @@ For more details, please refer to the [Verl Installation Guide](https://verl.rea
 
 ### 1. 📝 Generate Multi-perspective SFT Dataset
 
-To foster diverse exploration strategies, we introduce a multi-perspective reasoning warm-up. We provide five distinct reasoning rationales located in `prompts/muti/`:
+To foster diverse exploration strategies, we introduce a multi-perspective reasoning warm-up. We provide five distinct reasoning rationales located in `prompts/multi/`:
 
 We employ **Qwen3-Max** through **[Alibaba Cloud Model Studio](https://modelstudio.alibabacloud.com/)** to generate multi-perspective reasoning traces.  
 In principle, any comparable large language model can be substituted for this step.  
